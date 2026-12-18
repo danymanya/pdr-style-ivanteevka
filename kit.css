@@ -1,0 +1,24 @@
+.hero{min-height:100svh}.hero-art img{object-fit:cover}.review-copy{white-space:pre-line}.wordmark{display:grid;width:auto}.hero:not(:has(.hero-art)){background:linear-gradient(120deg,#121212,#303334)}
+.callback-form .booking-intro{color:#454845;margin-bottom:16px}
+.callback-form .actions{margin-top:16px}
+#booking-open[hidden]{display:none}
+.booking-dialog{width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:20px;color:#151719;background:#f3f2ed;overflow:auto}
+.booking-dialog::backdrop{background:#000b}
+.booking-dialog .callback-form{padding:clamp(18px,4vw,30px)}
+.booking-head{display:flex;align-items:start;gap:12px;justify-content:space-between}
+#booking-close{background:transparent;color:inherit;border:1px solid #9c9f9e;border-radius:50%;min-width:40px;min-height:40px;font-size:25px;line-height:1;cursor:pointer}
+.booking-dialog [type=submit]{margin-top:20px;background:#151719;color:#fff}
+.booking-status:not(:empty){margin-top:14px;font-weight:650}
+
+
+.hero .hero-art img{object-position:center 51%}
+.quote-zone .quote-band.callback-band{display:block;width:min(600px,calc(100% - 36px));margin-inline:auto}
+#callback-demo{background:#f1f0eb;padding:clamp(20px,5vw,30px)}
+#callback-demo h2{color:#151719;font-size:clamp(32px,6vw,48px);letter-spacing:-.06em;line-height:1.07;margin:0 0 14px}
+#callback-demo .callback-intro{color:#575e64;margin-bottom:clamp(24px,6vw,40px)}
+#callback-demo input:not([type=checkbox]){min-height:56px}
+#callback-demo select{min-height:54px}
+#callback-status{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* Keep the hero actions above the fixed mobile contact bar. */
+@media(max-width:740px){.hero .hero-body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}}
