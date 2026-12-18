@@ -1,0 +1,10 @@
+/* Frame the supplied vertical photograph without stretching or modifying it. */
+.hero .pdr-toolwall{margin:0;inset:0 0 0 auto;width:65%;height:100%}
+.hero .pdr-toolwall img{object-fit:cover;object-position:50% 35%}
+.hero .pdr-toolwall::after{background:linear-gradient(90deg,#0d0e0e 0%,rgba(13,14,14,.9) 12%,rgba(13,14,14,.69) 30%,rgba(13,14,14,.16) 69%,transparent 100%),linear-gradient(0deg,#0d0e0e 0%,transparent 33%)}
+@media(min-width:741px) and (max-width:1000px){.hero .pdr-toolwall{width:72%}.hero .pdr-toolwall::after{background:linear-gradient(90deg,#0d0e0e,rgba(13,14,14,.82) 33%,rgba(13,14,14,.32) 70%,transparent),linear-gradient(0deg,#0d0e0e,transparent 30%)}}
+@media(max-width:740px){
+ .hero .pdr-toolwall{inset:0;width:100%}
+ .hero .pdr-toolwall img{object-position:center 25%}
+ .hero .pdr-toolwall::after{background:linear-gradient(0deg,#0d0e0e 0%,rgba(13,14,14,.95) 24%,rgba(13,14,14,.82) 52%,rgba(13,14,14,.22) 88%,rgba(13,14,14,.12)),linear-gradient(90deg,rgba(13,14,14,.25),transparent 90%)}
+}
